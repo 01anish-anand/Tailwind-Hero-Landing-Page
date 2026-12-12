@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Project — Write, plan, share. With AI at your side.</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-slate-900 antialiased selection:bg-orange-100 selection:text-orange-900">
+
+  <!-- Navigation Section (Sticky Navbar) -->
+  <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-slate-100">
+    <nav class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+      <!-- Logo text on the left -->
+      <a href="#" class="flex items-center gap-2 text-lg font-bold tracking-tight text-slate-900">
+        <span class="text-slate-900">&#10022; Project</span>
+      </a>
+
+      <!-- Navigation links & CTA button on the right -->
+      <div class="flex items-center gap-8">
+        <ul class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+          <li><a href="#product" class="hover:text-slate-900 transition-colors">Product</a></li>
+          <li><a href="#solutions" class="hover:text-slate-900 transition-colors">Solutions</a></li>
+          <li><a href="#resources" class="hover:text-slate-900 transition-colors">Resources</a></li>
+          <li><a href="#pricing" class="hover:text-slate-900 transition-colors">Pricing</a></li>
+          <li><a href="#login" class="hover:text-slate-900 transition-colors">Log in</a></li>
+        </ul>
+
+        <a
+          href="#get-started"
+          class="bg-slate-900 hover:bg-slate-800 text-white text-sm font-medium px-4 py-2 rounded-md shadow-sm transition-colors"
+        >
+          Get AI free.
+        </a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section with gradient background from light orange to white -->
+  <main class="relative bg-gradient-to-b from-orange-50 via-orange-50/40 to-white pt-16 pb-28 px-6 overflow-x-clip">
+    <div class="max-w-6xl mx-auto text-center">
+
+      <!-- Large Headline -->
+      <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-slate-900 leading-tight max-w-3xl mx-auto">
+        Write, plan, share.<br />
+        With AI at your side.
+      </h1>
+
+      <!-- Descriptive Paragraph -->
+      <p class="mt-5 text-base sm:text-lg text-slate-600 max-w-xl mx-auto leading-relaxed">
+        It is the connected workspace where better, faster work happens. Now with AI.
+      </p>
+
+      <!-- Call-To-Action Buttons using relative and absolute utilities -->
+      <div class="relative mt-8 h-12 flex items-center justify-center">
+        <div class="relative w-80 sm:w-96 h-12">
+          <a
+            href="#get-ai-free"
+            class="absolute left-2 sm:left-4 top-0 bg-slate-900 hover:bg-slate-800 text-white text-sm font-semibold px-5 py-3 rounded-md shadow-sm transition-colors"
+          >
+            Get AI free &rarr;
+          </a>
+          <a
+            href="#request-demo"
+            class="absolute right-2 sm:right-4 top-0 bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold px-5 py-3 rounded-md shadow-sm transition-colors"
+          >
+            Request a demo
+          </a>
+        </div>
+      </div>
+
+      <!-- Dashboard Preview Section with parent relative container -->
+      <section aria-label="Workspace Dashboard Preview" class="relative mt-14 max-w-4xl mx-auto h-[340px] sm:h-[420px] md:h-[460px]">
+
+        <!-- Main Dashboard Image centered using absolute positioning -->
+        <div class="absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 z-10 w-[85%] sm:w-[68%] md:w-[60%] rounded-xl overflow-hidden shadow-2xl border border-slate-200 bg-white">
+          <img
+            src="./assets/images/dashboard-preview.png"
+            alt="Project AI Workspace Dashboard Preview"
+            class="w-full h-auto object-cover block"
+          />
+        </div>
+
+        <!-- Floating Card 1: Tasks Card -->
+        <div class="absolute left-0 sm:left-4 md:left-8 top-6 sm:top-10 z-20 bg-white/95 backdrop-blur-sm border border-slate-100 rounded-xl shadow-lg px-4 py-3.5 text-left w-48 sm:w-56">
+          <div class="flex items-center gap-2.5">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-orange-100 text-orange-600 text-base shrink-0">
+              &#128203;
+            </span>
+            <div>
+              <p class="text-xs font-semibold text-slate-900">Tasks</p>
+              <p class="text-xs text-slate-500 mt-0.5">12 tasks completed today</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating Card 2: Project Status Card -->
+        <div class="absolute right-0 sm:right-4 md:right-8 top-10 sm:top-14 z-20 bg-white/95 backdrop-blur-sm border border-slate-100 rounded-xl shadow-lg px-4 py-3.5 text-left w-48 sm:w-56">
+          <div class="flex items-center gap-2.5">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-emerald-100 text-emerald-600 font-bold text-sm shrink-0">
+              &#10003;
+            </span>
+            <div>
+              <p class="text-xs font-semibold text-slate-900">Project Status</p>
+              <span class="inline-block mt-1 px-2 py-0.5 text-[11px] font-medium rounded-full bg-emerald-50 text-emerald-700 border border-emerald-200">
+                On Track
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Floating Card 3: Team Activity Card -->
+        <div class="absolute right-2 sm:right-10 md:right-16 bottom-4 sm:bottom-8 z-20 bg-white/95 backdrop-blur-sm border border-slate-100 rounded-xl shadow-lg px-4 py-3.5 text-left w-52 sm:w-60">
+          <p class="text-xs font-semibold text-slate-900 mb-2">Team Activity</p>
+          <div class="flex items-center justify-between">
+            <div class="flex -space-x-2">
+              <img
+                src="./assets/images/avatar-1.svg"
+                alt="Team member 1"
+                class="w-7 h-7 rounded-full ring-2 ring-white object-cover"
+              />
+              <img
+                src="./assets/images/avatar-2.svg"
+                alt="Team member 2"
+                class="w-7 h-7 rounded-full ring-2 ring-white object-cover"
+              />
+              <img
+                src="./assets/images/avatar-3.svg"
+                alt="Team member 3"
+                class="w-7 h-7 rounded-full ring-2 ring-white object-cover"
+              />
+            </div>
+            <span class="text-xs font-medium text-emerald-600 flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+              +5 online
+            </span>
+          </div>
+        </div>
+
+      </section>
+    </div>
+  </main>
+
+  <!-- Fixed Chat Widget -->
+  <button
+    type="button"
+    aria-label="Open support chat"
+    class="fixed bottom-6 right-6 z-50 w-12 h-12 rounded-xl bg-slate-900 hover:bg-slate-800 text-white shadow-xl flex items-center justify-center text-xl transition-transform hover:scale-105 cursor-pointer"
+  >
+    &#128172;
+  </button>
+
+</body>
+</html>
